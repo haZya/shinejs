@@ -38,9 +38,9 @@
     "lint:fix": "eslint . --fix"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^9.0.0",
-    "@cspell/eslint-plugin": "^10.0.1",
-    "eslint": "^10.5.0",
+    "@antfu/eslint-config": "^9.3.0",
+    "@cspell/eslint-plugin": "^10.1.1",
+    "eslint": "^10.9.1",
     "eslint-plugin-format": "^2.0.1"
   }
 }
